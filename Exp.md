@@ -9,6 +9,19 @@ show_tile: true
 
 > Rainbow Road.
 
+### QA/Support Engineer at Control D:
+
+- Test and validate new features and bug fixes for the CLI Daemon.
+- Prevent regressions from releasing to Prod.
+- Handle support escalations.
+- Work with enterprise clients to integrate Control D into their existing infrasturcture.
+- Maintain our active and helpful user communitues.
+- Serve as the Subject Matter Expert to other teams for the CLI.
+- Validate bug reports and provide developers with technical, accurate, actionalbe information for remmediation.
+- Plan, organize, and lead each release with other teams for synchronized, low-risk deployments.
+- Automate lab infrastructure deployments that range from embeded IOT devices to complex enterprise environments.
+
+
 ### DevOps:
 
 -   Infrastructure as Code (IaC) using Ansible and Terraform.
@@ -68,6 +81,6 @@ When I graduated high school in 2007 I said I’d never go back even if they pai
 
 I continued working in K-12 schools for a decade. I focused on Automation, Virtualization, and Security using Open Source Tools. K12 provided me with ample opportunities to give back to the community and invest in students the way so many had invested in me during my life.
 
-In 2018 I left K12 to work at an EdTech Startup in Little Rock as a DevOps Engineer and eventually became the organizations Subject Matter Expert in Networking & Security. After a sabattical - I returned to the Enterprise as a Systems Engineer for a large financial institution.
+In 2018 I left K12 to work at an EdTech Startup in Little Rock as a DevOps Engineer and eventually became the organizations Subject Matter Expert in Networking & Security. After a sabattical - I returned to the Enterprise as a Systems Engineer in Fin Tech for a little more than a year.
 
-As of June 2023 - I'm a DevOps Engineer for ALTR, Inc.
+In 2023 I started my current role at Control D as a QA/Support Engineer. I focus on our CLI and handle support escalations from our Business clients.
